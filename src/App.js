@@ -101,7 +101,7 @@ export default function App() {
   return (
     <MyContext1.Provider value={{ text, setText }}>
       <MyContext2.Provider value={{ permission, setPermission }}>
-        <Router basename="Admin">
+        <Router basename="development">
           <Suspense fallback={<div>Loading...</div>}>
             <Routes>
               <Route path="/" element={<Login />} />
